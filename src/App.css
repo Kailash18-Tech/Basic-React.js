@@ -1,0 +1,48 @@
+ /* Container */
+.container {
+  width: 90%;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 2rem;
+}
+
+/* Car Card */
+.car-card {
+  display: inline-block;
+  width: 300px;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translatey(-30px);
+}
+
+/* Image */
+.car-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Text */
+.car-card h3 {
+  color: #222;
+  margin: 10px 0;
+}
+
+.car-card p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #555;
+} 
